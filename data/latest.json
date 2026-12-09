@@ -1,0 +1,219 @@
+{
+  "generated_at": "2026-12-09T06:54:26+00:00",
+  "date": "2026-12-09",
+  "sets": [
+    {
+      "name": "Vendetta",
+      "code": "VEN",
+      "total": 166,
+      "cards": [
+        {
+          "key": "sig-ven-189",
+          "num": 189,
+          "champ": "Akali",
+          "title": "Rogue Assassin",
+          "n": 8,
+          "median": 1727.17,
+          "low": 916.58,
+          "cheapest": 442.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Akali+signature+189&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-ven-190",
+          "num": 190,
+          "champ": "Renekton",
+          "title": "Butcher of the Sands",
+          "n": 9,
+          "median": 320.0,
+          "low": 300.0,
+          "cheapest": 97.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Renekton+signature+190&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-ven-191",
+          "num": 191,
+          "champ": "Zed",
+          "title": "Master of Shadows",
+          "n": 12,
+          "median": 964.63,
+          "low": 783.36,
+          "cheapest": 217.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Zed+signature+191&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-ven-192",
+          "num": 192,
+          "champ": "Nasus",
+          "title": "Curator of the Sands",
+          "n": 12,
+          "median": 495.88,
+          "low": 396.5,
+          "cheapest": 156.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Nasus+signature+192&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-ven-193",
+          "num": 193,
+          "champ": "Shen",
+          "title": "Eye of Twilight",
+          "n": 9,
+          "median": 550.0,
+          "low": 430.0,
+          "cheapest": 285.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Shen+signature+193&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-ven-194",
+          "num": 194,
+          "champ": "Jayce",
+          "title": "Defender of Tomorrow",
+          "n": 11,
+          "median": 784.95,
+          "low": 732.71,
+          "cheapest": 442.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Jayce+signature+194&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-ven-195",
+          "num": 195,
+          "champ": "Mel",
+          "title": "Soul's Reflection",
+          "n": 6,
+          "median": 929.22,
+          "low": 642.78,
+          "cheapest": 210.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Mel+signature+195&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-ven-196",
+          "num": 196,
+          "champ": "Ambessa",
+          "title": "Matriarch of War",
+          "n": 7,
+          "median": 316.05,
+          "low": 296.22,
+          "cheapest": 99.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ambessa+signature+196&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-ven-197",
+          "num": 197,
+          "champ": "Kennen",
+          "title": "Heart of the Tempest",
+          "n": 8,
+          "median": 756.69,
+          "low": 668.66,
+          "cheapest": 322.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Kennen+signature+197&_sacat=183454&LH_BIN=1"
+        }
+      ]
+    },
+    {
+      "name": "Radiance",
+      "code": "RAD",
+      "total": 167,
+      "cards": [
+        {
+          "key": "sig-rad-168",
+          "num": 168,
+          "champ": "Ekko",
+          "title": "Timebreaker",
+          "n": 5,
+          "median": 361.79,
+          "low": 360.0,
+          "cheapest": 339.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ekko+signature+168&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-rad-169",
+          "num": 169,
+          "champ": "Ziggs",
+          "title": "Hexplosives Expert",
+          "n": 12,
+          "median": 660.0,
+          "low": 599.75,
+          "cheapest": 469.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ziggs+signature+169&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-rad-170",
+          "num": 170,
+          "champ": "Mordekaiser",
+          "title": "Iron Revenant",
+          "n": 6,
+          "median": 733.31,
+          "low": 638.81,
+          "cheapest": 500.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Mordekaiser+signature+170&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-rad-171",
+          "num": 171,
+          "champ": "Orianna",
+          "title": "Lady of Clockwork",
+          "n": 8,
+          "median": 640.85,
+          "low": 457.16,
+          "cheapest": 405.54,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Orianna+signature+171&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-rad-172",
+          "num": 172,
+          "champ": "K'Sante",
+          "title": "Pride of Nazumah",
+          "n": 1,
+          "median": 757.16,
+          "low": 757.16,
+          "cheapest": 757.16,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+K%27Sante+signature+172&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-rad-173",
+          "num": 173,
+          "champ": "Riven",
+          "title": "The Exile",
+          "n": 11,
+          "median": 750.0,
+          "low": 77.0,
+          "cheapest": 54.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Riven+signature+173&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-rad-174",
+          "num": 174,
+          "champ": "Seraphine",
+          "title": "Starry-Eyed Songstress",
+          "n": 8,
+          "median": 1088.14,
+          "low": 951.75,
+          "cheapest": 855.24,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Seraphine+signature+174&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-rad-175",
+          "num": 175,
+          "champ": "Evelynn",
+          "title": "Agony's Embrace",
+          "n": 5,
+          "median": 805.47,
+          "low": 725.0,
+          "cheapest": 457.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Evelynn+signature+175&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-rad-176",
+          "num": 176,
+          "champ": "Jarvan IV",
+          "title": "Exemplar of Demacia",
+          "n": 4,
+          "median": 510.0,
+          "low": 389.0,
+          "cheapest": 145.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Jarvan+IV+signature+176&_sacat=183454&LH_BIN=1"
+        }
+      ]
+    }
+  ],
+  "method": "Median of current eBay Buy It Now asking prices (incl. shipping) for raw, English copies identified by card number (or full Legend name + set). Graded, Chinese, damaged, alt-art and low-feedback listings removed. Asking prices, not sold prices."
+}
