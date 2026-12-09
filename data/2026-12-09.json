@@ -1,10 +1,195 @@
 {
-  "generated_at": "2026-12-09T06:56:00+00:00",
+  "generated_at": "2026-12-09T07:20:24+00:00",
   "date": "2026-12-09",
   "sets": [
     {
+      "name": "Radiance",
+      "code": "RAD",
+      "id": "rad",
+      "note": "",
+      "total": 167,
+      "cards": [
+        {
+          "key": "sig-rad-168",
+          "num": 168,
+          "champ": "Ekko",
+          "title": "Timebreaker",
+          "n": 5,
+          "median": 361.79,
+          "low": 360.0,
+          "cheapest": 339.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ekko+signature+168&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-rad-169",
+          "num": 169,
+          "champ": "Ziggs",
+          "title": "Hexplosives Expert",
+          "n": 12,
+          "median": 660.0,
+          "low": 599.75,
+          "cheapest": 469.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ziggs+signature+169&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-rad-170",
+          "num": 170,
+          "champ": "Mordekaiser",
+          "title": "Iron Revenant",
+          "n": 7,
+          "median": 800.0,
+          "low": 648.08,
+          "cheapest": 500.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Mordekaiser+signature+170&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-rad-171",
+          "num": 171,
+          "champ": "Orianna",
+          "title": "Lady of Clockwork",
+          "n": 8,
+          "median": 640.85,
+          "low": 457.16,
+          "cheapest": 405.54,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Orianna+signature+171&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-rad-172",
+          "num": 172,
+          "champ": "K'Sante",
+          "title": "Pride of Nazumah",
+          "n": 1,
+          "median": 757.16,
+          "low": 757.16,
+          "cheapest": 757.16,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+K%27Sante+signature+172&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-rad-173",
+          "num": 173,
+          "champ": "Riven",
+          "title": "The Exile",
+          "n": 12,
+          "median": 775.0,
+          "low": 84.0,
+          "cheapest": 54.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Riven+signature+173&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-rad-174",
+          "num": 174,
+          "champ": "Seraphine",
+          "title": "Starry-Eyed Songstress",
+          "n": 8,
+          "median": 1088.14,
+          "low": 951.75,
+          "cheapest": 855.24,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Seraphine+signature+174&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-rad-175",
+          "num": 175,
+          "champ": "Evelynn",
+          "title": "Agony's Embrace",
+          "n": 5,
+          "median": 805.47,
+          "low": 725.0,
+          "cheapest": 457.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Evelynn+signature+175&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-rad-176",
+          "num": 176,
+          "champ": "Jarvan IV",
+          "title": "Exemplar of Demacia",
+          "n": 4,
+          "median": 510.0,
+          "low": 389.0,
+          "cheapest": 145.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Jarvan+IV+signature+176&_sacat=183454&LH_BIN=1"
+        }
+      ]
+    },
+    {
+      "name": "Radiance Heartsteel",
+      "code": "RAD",
+      "id": "rad-heartsteel",
+      "note": "The six Heartsteel band overnumbers from Radiance, signed.",
+      "total": 167,
+      "cards": [
+        {
+          "key": "sig-rad-heartsteel-178",
+          "num": 178,
+          "champ": "K'Sante",
+          "title": "Courageous",
+          "n": 10,
+          "median": 339.9,
+          "low": 270.84,
+          "cheapest": 189.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+K%27Sante+signature+178&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-rad-heartsteel-179",
+          "num": 179,
+          "champ": "Aphelios",
+          "title": "Exalted",
+          "n": 10,
+          "median": 428.02,
+          "low": 378.88,
+          "cheapest": 260.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Aphelios+signature+179&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-rad-heartsteel-180",
+          "num": 180,
+          "champ": "Ezreal",
+          "title": "Dashing",
+          "n": 9,
+          "median": 491.19,
+          "low": 374.95,
+          "cheapest": 305.98,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ezreal+signature+180&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-rad-heartsteel-181",
+          "num": 181,
+          "champ": "Yone",
+          "title": "Blademaster",
+          "n": 5,
+          "median": 561.36,
+          "low": 451.8,
+          "cheapest": 400.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Yone+signature+181&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-rad-heartsteel-182",
+          "num": 182,
+          "champ": "Kayn",
+          "title": "Unleashed",
+          "n": 13,
+          "median": 438.11,
+          "low": 245.98,
+          "cheapest": 100.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Kayn+signature+182&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-rad-heartsteel-183",
+          "num": 183,
+          "champ": "Sett",
+          "title": "Kingpin",
+          "n": 9,
+          "median": 499.99,
+          "low": 405.0,
+          "cheapest": 399.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Sett+signature+183&_sacat=183454&LH_BIN=1"
+        }
+      ]
+    },
+    {
       "name": "Vendetta",
       "code": "VEN",
+      "id": "ven",
+      "note": "",
       "total": 166,
       "cards": [
         {
@@ -56,10 +241,10 @@
           "num": 193,
           "champ": "Shen",
           "title": "Eye of Twilight",
-          "n": 9,
-          "median": 550.0,
-          "low": 430.0,
-          "cheapest": 285.0,
+          "n": 10,
+          "median": 495.23,
+          "low": 332.5,
+          "cheapest": 279.0,
           "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Shen+signature+193&_sacat=183454&LH_BIN=1"
         },
         {
@@ -109,108 +294,425 @@
       ]
     },
     {
-      "name": "Radiance",
-      "code": "RAD",
-      "total": 167,
+      "name": "Unleashed",
+      "code": "UNL",
+      "id": "unl",
+      "note": "",
+      "total": 219,
       "cards": [
         {
-          "key": "sig-rad-168",
-          "num": 168,
-          "champ": "Ekko",
-          "title": "Timebreaker",
-          "n": 5,
-          "median": 361.79,
-          "low": 360.0,
-          "cheapest": 339.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ekko+signature+168&_sacat=183454&LH_BIN=1"
+          "key": "sig-unl-226",
+          "num": 226,
+          "champ": "Jhin",
+          "title": "Virtuoso",
+          "n": 13,
+          "median": 500.0,
+          "low": 425.0,
+          "cheapest": 174.98,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Jhin+signature+226&_sacat=183454&LH_BIN=1"
         },
         {
-          "key": "sig-rad-169",
-          "num": 169,
-          "champ": "Ziggs",
-          "title": "Hexplosives Expert",
-          "n": 12,
-          "median": 660.0,
-          "low": 599.75,
-          "cheapest": 469.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ziggs+signature+169&_sacat=183454&LH_BIN=1"
+          "key": "sig-unl-227",
+          "num": 227,
+          "champ": "Rengar",
+          "title": "Pridestalker",
+          "n": 2,
+          "median": 326.99,
+          "low": 275.99,
+          "cheapest": 224.98,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Rengar+signature+227&_sacat=183454&LH_BIN=1"
         },
         {
-          "key": "sig-rad-170",
-          "num": 170,
-          "champ": "Mordekaiser",
-          "title": "Iron Revenant",
-          "n": 6,
-          "median": 733.31,
-          "low": 638.81,
-          "cheapest": 500.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Mordekaiser+signature+170&_sacat=183454&LH_BIN=1"
+          "key": "sig-unl-228",
+          "num": 228,
+          "champ": "Pyke",
+          "title": "Bloodharbor Ripper",
+          "n": 3,
+          "median": 464.74,
+          "low": 349.86,
+          "cheapest": 234.98,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Pyke+signature+228&_sacat=183454&LH_BIN=1"
         },
         {
-          "key": "sig-rad-171",
-          "num": 171,
-          "champ": "Orianna",
-          "title": "Lady of Clockwork",
+          "key": "sig-unl-229",
+          "num": 229,
+          "champ": "Vi",
+          "title": "Piltover Enforcer",
+          "n": 9,
+          "median": 699.99,
+          "low": 406.99,
+          "cheapest": 227.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Vi+signature+229&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-unl-230",
+          "num": 230,
+          "champ": "Lillia",
+          "title": "Bashful Bloom",
           "n": 8,
-          "median": 640.85,
-          "low": 457.16,
-          "cheapest": 405.54,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Orianna+signature+171&_sacat=183454&LH_BIN=1"
+          "median": 473.65,
+          "low": 374.99,
+          "cheapest": 182.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Lillia+signature+230&_sacat=183454&LH_BIN=1"
         },
         {
-          "key": "sig-rad-172",
-          "num": 172,
-          "champ": "K'Sante",
-          "title": "Pride of Nazumah",
-          "n": 1,
-          "median": 757.16,
-          "low": 757.16,
-          "cheapest": 757.16,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+K%27Sante+signature+172&_sacat=183454&LH_BIN=1"
-        },
-        {
-          "key": "sig-rad-173",
-          "num": 173,
-          "champ": "Riven",
-          "title": "The Exile",
-          "n": 11,
-          "median": 750.0,
-          "low": 77.0,
-          "cheapest": 54.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Riven+signature+173&_sacat=183454&LH_BIN=1"
-        },
-        {
-          "key": "sig-rad-174",
-          "num": 174,
-          "champ": "Seraphine",
-          "title": "Starry-Eyed Songstress",
-          "n": 8,
-          "median": 1088.14,
-          "low": 951.75,
-          "cheapest": 855.24,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Seraphine+signature+174&_sacat=183454&LH_BIN=1"
-        },
-        {
-          "key": "sig-rad-175",
-          "num": 175,
-          "champ": "Evelynn",
-          "title": "Agony's Embrace",
-          "n": 5,
-          "median": 805.47,
-          "low": 725.0,
-          "cheapest": 457.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Evelynn+signature+175&_sacat=183454&LH_BIN=1"
-        },
-        {
-          "key": "sig-rad-176",
-          "num": 176,
-          "champ": "Jarvan IV",
-          "title": "Exemplar of Demacia",
+          "key": "sig-unl-231",
+          "num": 231,
+          "champ": "Master Yi",
+          "title": "Wuju Master",
           "n": 4,
-          "median": 510.0,
-          "low": 389.0,
-          "cheapest": 145.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Jarvan+IV+signature+176&_sacat=183454&LH_BIN=1"
+          "median": 316.93,
+          "low": 286.65,
+          "cheapest": 264.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Master+Yi+signature+231&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-unl-232",
+          "num": 232,
+          "champ": "Vex",
+          "title": "Gloomist",
+          "n": 9,
+          "median": 577.15,
+          "low": 431.99,
+          "cheapest": 98.67,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Vex+signature+232&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-unl-233",
+          "num": 233,
+          "champ": "Ivern",
+          "title": "Green Father",
+          "n": 6,
+          "median": 615.0,
+          "low": 492.87,
+          "cheapest": 420.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ivern+signature+233&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-unl-234",
+          "num": 234,
+          "champ": "Diana",
+          "title": "Scorn of the Moon",
+          "n": 5,
+          "median": 1200.0,
+          "low": 848.88,
+          "cheapest": 587.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Diana+signature+234&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-unl-235",
+          "num": 235,
+          "champ": "LeBlanc",
+          "title": "Deceiver",
+          "n": 13,
+          "median": 782.0,
+          "low": 494.9,
+          "cheapest": 475.82,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+LeBlanc+signature+235&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-unl-236",
+          "num": 236,
+          "champ": "Kha'Zix",
+          "title": "Voidreaver",
+          "n": 9,
+          "median": 489.9,
+          "low": 398.55,
+          "cheapest": 188.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Kha%27Zix+signature+236&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-unl-237",
+          "num": 237,
+          "champ": "Poppy",
+          "title": "Keeper of the Hammer",
+          "n": 4,
+          "median": 414.99,
+          "low": 220.96,
+          "cheapest": 193.87,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Poppy+signature+237&_sacat=183454&LH_BIN=1"
+        }
+      ]
+    },
+    {
+      "name": "Spiritforged",
+      "code": "SFD",
+      "id": "sfd",
+      "note": "In Spiritforged the signed cards are the champion units, not the Legends.",
+      "total": 221,
+      "cards": [
+        {
+          "key": "sig-sfd-223",
+          "num": 223,
+          "champ": "Vayne",
+          "title": "Hunter",
+          "n": 2,
+          "median": 1402.13,
+          "low": 1226.07,
+          "cheapest": 1050.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Vayne+signature+223&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-sfd-224",
+          "num": 224,
+          "champ": "Aphelios",
+          "title": "Exalted",
+          "n": 4,
+          "median": 702.0,
+          "low": 622.5,
+          "cheapest": 465.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Aphelios+signature+224&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-sfd-225",
+          "num": 225,
+          "champ": "Irelia",
+          "title": "Fervent",
+          "n": 3,
+          "median": 1964.77,
+          "low": 1754.26,
+          "cheapest": 1543.74,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Irelia+signature+225&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-sfd-227",
+          "num": 227,
+          "champ": "Ahri",
+          "title": "Inquisitive",
+          "n": 2,
+          "median": 5919.5,
+          "low": 5359.75,
+          "cheapest": 4800.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ahri+signature+227&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-sfd-228",
+          "num": 228,
+          "champ": "Bard",
+          "title": "Mercurial",
+          "n": 5,
+          "median": 400.0,
+          "low": 220.83,
+          "cheapest": 220.83,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Bard+signature+228&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-sfd-230",
+          "num": 230,
+          "champ": "Teemo",
+          "title": "Strategist",
+          "n": 1,
+          "median": 1355.26,
+          "low": 1355.26,
+          "cheapest": 1355.26,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Teemo+signature+230&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-sfd-232",
+          "num": 232,
+          "champ": "Sett",
+          "title": "Brawler",
+          "n": 7,
+          "median": 456.11,
+          "low": 447.95,
+          "cheapest": 445.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Sett+signature+232&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-sfd-233",
+          "num": 233,
+          "champ": "Yone",
+          "title": "Blademaster",
+          "n": 3,
+          "median": 549.99,
+          "low": 522.47,
+          "cheapest": 494.95,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Yone+signature+233&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-sfd-235",
+          "num": 235,
+          "champ": "Yasuo",
+          "title": "Windrider",
+          "n": 10,
+          "median": 713.17,
+          "low": 622.49,
+          "cheapest": 341.36,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Yasuo+signature+235&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-sfd-236",
+          "num": 236,
+          "champ": "Darius",
+          "title": "Executioner",
+          "n": 4,
+          "median": 443.62,
+          "low": 288.24,
+          "cheapest": 288.24,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Darius+signature+236&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-sfd-237",
+          "num": 237,
+          "champ": "Karma",
+          "title": "Channeler",
+          "n": 4,
+          "median": 522.63,
+          "low": 463.74,
+          "cheapest": 384.95,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Karma+signature+237&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-sfd-239",
+          "num": 239,
+          "champ": "Soraka",
+          "title": "Wanderer",
+          "n": 5,
+          "median": 930.48,
+          "low": 800.0,
+          "cheapest": 759.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Soraka+signature+239&_sacat=183454&LH_BIN=1"
+        }
+      ]
+    },
+    {
+      "name": "Origins",
+      "code": "OGN",
+      "id": "ogn",
+      "note": "",
+      "total": 298,
+      "cards": [
+        {
+          "key": "sig-ogn-299",
+          "num": 299,
+          "champ": "Kai'Sa",
+          "title": "Daughter of the Void",
+          "n": 0,
+          "median": null,
+          "low": null,
+          "cheapest": null,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Kai%27Sa+signature+299&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-ogn-300",
+          "num": 300,
+          "champ": "Volibear",
+          "title": "Relentless Storm",
+          "n": 7,
+          "median": 919.24,
+          "low": 808.25,
+          "cheapest": 750.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Volibear+signature+300&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-ogn-301",
+          "num": 301,
+          "champ": "Jinx",
+          "title": "Loose Cannon",
+          "n": 5,
+          "median": 2000.0,
+          "low": 1350.0,
+          "cheapest": 92.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Jinx+signature+301&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-ogn-302",
+          "num": 302,
+          "champ": "Darius",
+          "title": "Hand of Noxus",
+          "n": 6,
+          "median": 505.68,
+          "low": 397.5,
+          "cheapest": 375.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Darius+signature+302&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-ogn-303",
+          "num": 303,
+          "champ": "Ahri",
+          "title": "Nine-Tailed Fox",
+          "n": 6,
+          "median": 3569.49,
+          "low": 2434.75,
+          "cheapest": 1251.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ahri+signature+303&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-ogn-304",
+          "num": 304,
+          "champ": "Lee Sin",
+          "title": "Blind Monk",
+          "n": 2,
+          "median": 1112.49,
+          "low": 1106.25,
+          "cheapest": 1100.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Lee+Sin+signature+304&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-ogn-305",
+          "num": 305,
+          "champ": "Yasuo",
+          "title": "Unforgiven",
+          "n": 3,
+          "median": 1905.17,
+          "low": 1377.59,
+          "cheapest": 850.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Yasuo+signature+305&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-ogn-306",
+          "num": 306,
+          "champ": "Leona",
+          "title": "Radiant Dawn",
+          "n": 3,
+          "median": 784.95,
+          "low": 771.02,
+          "cheapest": 757.09,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Leona+signature+306&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-ogn-307",
+          "num": 307,
+          "champ": "Teemo",
+          "title": "Swift Scout",
+          "n": 2,
+          "median": 1872.99,
+          "low": 1686.5,
+          "cheapest": 1500.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Teemo+signature+307&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-ogn-308",
+          "num": 308,
+          "champ": "Viktor",
+          "title": "Herald of the Arcane",
+          "n": 1,
+          "median": 1500.0,
+          "low": 1500.0,
+          "cheapest": 1500.0,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Viktor+signature+308&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-ogn-309",
+          "num": 309,
+          "champ": "Miss Fortune",
+          "title": "Bounty Hunter",
+          "n": 7,
+          "median": 1106.99,
+          "low": 585.09,
+          "cheapest": 463.76,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Miss+Fortune+signature+309&_sacat=183454&LH_BIN=1"
+        },
+        {
+          "key": "sig-ogn-310",
+          "num": 310,
+          "champ": "Sett",
+          "title": "The Boss",
+          "n": 3,
+          "median": 808.0,
+          "low": 704.0,
+          "cheapest": 599.99,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Sett+signature+310&_sacat=183454&LH_BIN=1"
         }
       ]
     }
