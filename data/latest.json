@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:56:55+00:00",
+  "generated_at": "2026-12-09T08:08:05+00:00",
   "date": "2026-12-09",
   "sets": [
     {
@@ -16,10 +16,23 @@
           "title": "Timebreaker",
           "n": 3,
           "fresh": 2,
-          "median": 361.79,
+          "ask_median": 361.79,
           "low": 339.0,
           "cheapest": 339.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ekko+signature+168&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ekko+signature+168&_sacat=183454&LH_BIN=1",
+          "median": 330.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/rad/ekko-boy-who-shattered-time-signature-168",
+          "tcg_market": 445.0,
+          "tcg_low": 330.0,
+          "fair": 330.0,
+          "psa10": 510.0,
+          "psa10_n": 2,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 521.0
+          }
         },
         {
           "key": "sig-rad-169",
@@ -28,10 +41,23 @@
           "title": "Hexplosives Expert",
           "n": 7,
           "fresh": 1,
-          "median": 599.0,
+          "ask_median": 599.0,
           "low": 505.98,
           "cheapest": 469.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ziggs+signature+169&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ziggs+signature+169&_sacat=183454&LH_BIN=1",
+          "median": 519.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/rad/ziggs-hexplosives-expert-signature-169",
+          "tcg_market": 605.0,
+          "tcg_low": 519.0,
+          "fair": 519.0,
+          "psa10": 670.0,
+          "psa10_n": 2,
+          "last_sale": {
+            "day": "2026-11-16",
+            "grade": "PSA 10",
+            "price": 670.0
+          }
         },
         {
           "key": "sig-rad-170",
@@ -40,10 +66,23 @@
           "title": "Iron Revenant",
           "n": 6,
           "fresh": 2,
-          "median": 629.54,
+          "ask_median": 629.54,
           "low": 500.0,
           "cheapest": 500.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Mordekaiser+signature+170&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Mordekaiser+signature+170&_sacat=183454&LH_BIN=1",
+          "median": 480.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/rad/mordekaiser-iron-revenant-signature-170",
+          "tcg_market": 611.0,
+          "tcg_low": 480.0,
+          "fair": 480.0,
+          "psa10": null,
+          "psa10_n": 0,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "TAG 10",
+            "price": 818.0
+          }
         },
         {
           "key": "sig-rad-171",
@@ -52,10 +91,19 @@
           "title": "Lady of Clockwork",
           "n": 8,
           "fresh": 1,
-          "median": 457.55,
+          "ask_median": 457.55,
           "low": 457.55,
           "cheapest": 405.54,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Orianna+signature+171&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Orianna+signature+171&_sacat=183454&LH_BIN=1",
+          "median": 406.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/rad/orianna-lady-of-clockwork-signature-171",
+          "tcg_market": 476.0,
+          "tcg_low": 406.0,
+          "fair": 406.0,
+          "psa10": null,
+          "psa10_n": 0,
+          "last_sale": null
         },
         {
           "key": "sig-rad-172",
@@ -64,10 +112,19 @@
           "title": "Pride of Nazumah",
           "n": 1,
           "fresh": 0,
-          "median": 757.16,
+          "ask_median": 757.16,
           "low": 757.16,
           "cheapest": 757.16,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+K%27Sante+signature+172&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+K%27Sante+signature+172&_sacat=183454&LH_BIN=1",
+          "median": 220.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/rad/ksante-pride-of-nazumah-signature-172",
+          "tcg_market": 276.0,
+          "tcg_low": 220.0,
+          "fair": 220.0,
+          "psa10": null,
+          "psa10_n": 0,
+          "last_sale": null
         },
         {
           "key": "sig-rad-173",
@@ -76,10 +133,23 @@
           "title": "The Exile",
           "n": 8,
           "fresh": 1,
-          "median": 750.0,
+          "ask_median": 750.0,
           "low": 91.0,
           "cheapest": 54.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Riven+signature+173&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Riven+signature+173&_sacat=183454&LH_BIN=1",
+          "median": 630.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/rad/riven-the-exile-signature-173",
+          "tcg_market": 998.0,
+          "tcg_low": 630.0,
+          "fair": 630.0,
+          "psa10": 1519.0,
+          "psa10_n": 3,
+          "last_sale": {
+            "day": "2026-11-20",
+            "grade": "PSA 10",
+            "price": 1519.0
+          }
         },
         {
           "key": "sig-rad-174",
@@ -88,10 +158,23 @@
           "title": "Starry-Eyed Songstress",
           "n": 8,
           "fresh": 1,
-          "median": 969.33,
+          "ask_median": 969.33,
           "low": 969.33,
           "cheapest": 855.24,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Seraphine+signature+174&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Seraphine+signature+174&_sacat=183454&LH_BIN=1",
+          "median": 580.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/rad/seraphine-starry-eyed-songstress-signature-174",
+          "tcg_market": 836.0,
+          "tcg_low": 580.0,
+          "fair": 580.0,
+          "psa10": 1075.0,
+          "psa10_n": 7,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 1001.0
+          }
         },
         {
           "key": "sig-rad-175",
@@ -100,10 +183,19 @@
           "title": "Agony's Embrace",
           "n": 5,
           "fresh": 3,
-          "median": 805.47,
+          "ask_median": 805.47,
           "low": 725.0,
           "cheapest": 457.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Evelynn+signature+175&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Evelynn+signature+175&_sacat=183454&LH_BIN=1",
+          "median": 799.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/rad/evelynn-agonys-embrace-signature-175",
+          "tcg_market": 894.0,
+          "tcg_low": 799.0,
+          "fair": 799.0,
+          "psa10": null,
+          "psa10_n": 0,
+          "last_sale": null
         },
         {
           "key": "sig-rad-176",
@@ -112,10 +204,19 @@
           "title": "Exemplar of Demacia",
           "n": 3,
           "fresh": 0,
-          "median": 145.99,
+          "ask_median": 145.99,
           "low": 145.99,
           "cheapest": 145.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Jarvan+IV+signature+176&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Jarvan+IV+signature+176&_sacat=183454&LH_BIN=1",
+          "median": 243.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/rad/jarvan-iv-exemplar-of-demacia-signature-176",
+          "tcg_market": 288.0,
+          "tcg_low": 243.0,
+          "fair": 243.0,
+          "psa10": null,
+          "psa10_n": 0,
+          "last_sale": null
         }
       ]
     },
@@ -133,10 +234,23 @@
           "title": "Courageous",
           "n": 10,
           "fresh": 2,
-          "median": 330.8,
+          "ask_median": 330.8,
           "low": 189.99,
           "cheapest": 189.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+K%27Sante+signature+178&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+K%27Sante+signature+178&_sacat=183454&LH_BIN=1",
+          "median": 150.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/rad/ksante-courageous-heartsteel-signature-178",
+          "tcg_market": 208.0,
+          "tcg_low": 150.0,
+          "fair": 150.0,
+          "psa10": 555.0,
+          "psa10_n": 1,
+          "last_sale": {
+            "day": "2026-11-15",
+            "grade": "PSA 10",
+            "price": 555.0
+          }
         },
         {
           "key": "sig-rad-heartsteel-179",
@@ -145,10 +259,19 @@
           "title": "Exalted",
           "n": 10,
           "fresh": 2,
-          "median": 399.94,
+          "ask_median": 399.94,
           "low": 260.0,
           "cheapest": 260.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Aphelios+signature+179&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Aphelios+signature+179&_sacat=183454&LH_BIN=1",
+          "median": 235.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/rad/aphelios-exalted-heartsteel-signature-179",
+          "tcg_market": 326.0,
+          "tcg_low": 235.0,
+          "fair": 235.0,
+          "psa10": null,
+          "psa10_n": 0,
+          "last_sale": null
         },
         {
           "key": "sig-rad-heartsteel-180",
@@ -157,10 +280,23 @@
           "title": "Dashing",
           "n": 8,
           "fresh": 1,
-          "median": 500.0,
+          "ask_median": 500.0,
           "low": 348.37,
           "cheapest": 305.98,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ezreal+signature+180&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ezreal+signature+180&_sacat=183454&LH_BIN=1",
+          "median": 325.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/rad/ezreal-dashing-heartsteel-signature-180",
+          "tcg_market": 489.0,
+          "tcg_low": 325.0,
+          "fair": 325.0,
+          "psa10": 560.0,
+          "psa10_n": 1,
+          "last_sale": {
+            "day": "2026-11-15",
+            "grade": "PSA 10",
+            "price": 560.0
+          }
         },
         {
           "key": "sig-rad-heartsteel-181",
@@ -169,10 +305,23 @@
           "title": "Blademaster",
           "n": 5,
           "fresh": 0,
-          "median": 561.36,
+          "ask_median": 561.36,
           "low": 451.8,
           "cheapest": 400.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Yone+signature+181&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Yone+signature+181&_sacat=183454&LH_BIN=1",
+          "median": 259.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/rad/yone-blademaster-heartsteel-signature-181",
+          "tcg_market": 374.0,
+          "tcg_low": 259.0,
+          "fair": 259.0,
+          "psa10": 535.0,
+          "psa10_n": 2,
+          "last_sale": {
+            "day": "2026-11-15",
+            "grade": "PSA 10",
+            "price": 535.0
+          }
         },
         {
           "key": "sig-rad-heartsteel-182",
@@ -181,10 +330,23 @@
           "title": "Unleashed",
           "n": 9,
           "fresh": 2,
-          "median": 420.69,
+          "ask_median": 420.69,
           "low": 420.69,
           "cheapest": 100.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Kayn+signature+182&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Kayn+signature+182&_sacat=183454&LH_BIN=1",
+          "median": 300.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/rad/kayn-unleashed-heartsteel-signature-182",
+          "tcg_market": 477.0,
+          "tcg_low": 300.0,
+          "fair": 300.0,
+          "psa10": 756.0,
+          "psa10_n": 1,
+          "last_sale": {
+            "day": "2026-11-14",
+            "grade": "PSA 10",
+            "price": 756.0
+          }
         },
         {
           "key": "sig-rad-heartsteel-183",
@@ -193,10 +355,23 @@
           "title": "Kingpin",
           "n": 7,
           "fresh": 0,
-          "median": 495.53,
+          "ask_median": 495.53,
           "low": 399.99,
           "cheapest": 399.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Sett+signature+183&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Sett+signature+183&_sacat=183454&LH_BIN=1",
+          "median": 370.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/rad/sett-kingpin-heartsteel-signature-183",
+          "tcg_market": 418.0,
+          "tcg_low": 370.0,
+          "fair": 370.0,
+          "psa10": 416.0,
+          "psa10_n": 1,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 416.0
+          }
         }
       ]
     },
@@ -214,10 +389,23 @@
           "title": "Rogue Assassin",
           "n": 7,
           "fresh": 1,
-          "median": 1654.35,
+          "ask_median": 1654.35,
           "low": 995.87,
           "cheapest": 442.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Akali+signature+189&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Akali+signature+189&_sacat=183454&LH_BIN=1",
+          "median": 1450.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/vnd/akali-rogue-assassin-signature-189",
+          "tcg_market": 3160.0,
+          "tcg_low": 1450.0,
+          "fair": 1450.0,
+          "psa10": 2600.0,
+          "psa10_n": 59,
+          "last_sale": {
+            "day": "2026-11-21",
+            "grade": "PSA 10",
+            "price": 2022.0
+          }
         },
         {
           "key": "sig-ven-190",
@@ -226,10 +414,23 @@
           "title": "Butcher of the Sands",
           "n": 8,
           "fresh": 0,
-          "median": 97.99,
+          "ask_median": 97.99,
           "low": 97.99,
           "cheapest": 97.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Renekton+signature+190&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Renekton+signature+190&_sacat=183454&LH_BIN=1",
+          "median": 188.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/vnd/renekton-butcher-of-the-sands-signature-190",
+          "tcg_market": 316.0,
+          "tcg_low": 188.0,
+          "fair": 188.0,
+          "psa10": 356.0,
+          "psa10_n": 18,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 356.0
+          }
         },
         {
           "key": "sig-ven-191",
@@ -238,10 +439,23 @@
           "title": "Master of Shadows",
           "n": 10,
           "fresh": 3,
-          "median": 733.43,
+          "ask_median": 733.43,
           "low": 542.54,
           "cheapest": 217.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Zed+signature+191&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Zed+signature+191&_sacat=183454&LH_BIN=1",
+          "median": 500.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/vnd/zed-master-of-shadows-signature-191",
+          "tcg_market": 1107.0,
+          "tcg_low": 500.0,
+          "fair": 500.0,
+          "psa10": 1375.0,
+          "psa10_n": 52,
+          "last_sale": {
+            "day": "2026-11-18",
+            "grade": "TAG 10",
+            "price": 1250.0
+          }
         },
         {
           "key": "sig-ven-192",
@@ -250,10 +464,23 @@
           "title": "Curator of the Sands",
           "n": 12,
           "fresh": 2,
-          "median": 400.0,
+          "ask_median": 400.0,
           "low": 386.0,
           "cheapest": 156.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Nasus+signature+192&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Nasus+signature+192&_sacat=183454&LH_BIN=1",
+          "median": 320.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/vnd/nasus-curator-of-the-sands-signature-192",
+          "tcg_market": 526.0,
+          "tcg_low": 320.0,
+          "fair": 320.0,
+          "psa10": 525.0,
+          "psa10_n": 25,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 9",
+            "price": 203.0
+          }
         },
         {
           "key": "sig-ven-193",
@@ -262,10 +489,23 @@
           "title": "Eye of Twilight",
           "n": 9,
           "fresh": 3,
-          "median": 285.0,
+          "ask_median": 285.0,
           "low": 279.0,
           "cheapest": 279.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Shen+signature+193&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Shen+signature+193&_sacat=183454&LH_BIN=1",
+          "median": 270.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/vnd/shen-eye-of-twilight-signature-193",
+          "tcg_market": 463.0,
+          "tcg_low": 270.0,
+          "fair": 270.0,
+          "psa10": 410.0,
+          "psa10_n": 19,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 410.0
+          }
         },
         {
           "key": "sig-ven-194",
@@ -274,10 +514,23 @@
           "title": "Defender of Tomorrow",
           "n": 11,
           "fresh": 1,
-          "median": 784.95,
+          "ask_median": 784.95,
           "low": 700.0,
           "cheapest": 442.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Jayce+signature+194&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Jayce+signature+194&_sacat=183454&LH_BIN=1",
+          "median": 645.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/vnd/jayce-defender-of-tomorrow-signature-194",
+          "tcg_market": 1131.0,
+          "tcg_low": 645.0,
+          "fair": 645.0,
+          "psa10": 1125.0,
+          "psa10_n": 34,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 721.0
+          }
         },
         {
           "key": "sig-ven-195",
@@ -286,10 +539,23 @@
           "title": "Soul's Reflection",
           "n": 6,
           "fresh": 2,
-          "median": 575.0,
+          "ask_median": 575.0,
           "low": 575.0,
           "cheapest": 210.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Mel+signature+195&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Mel+signature+195&_sacat=183454&LH_BIN=1",
+          "median": 417.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/vnd/mel-souls-reflection-signature-195",
+          "tcg_market": 893.0,
+          "tcg_low": 417.0,
+          "fair": 417.0,
+          "psa10": 880.0,
+          "psa10_n": 28,
+          "last_sale": {
+            "day": "2026-11-21",
+            "grade": "PSA 10",
+            "price": 720.0
+          }
         },
         {
           "key": "sig-ven-196",
@@ -298,10 +564,23 @@
           "title": "Matriarch of War",
           "n": 7,
           "fresh": 1,
-          "median": 312.44,
+          "ask_median": 312.44,
           "low": 312.44,
           "cheapest": 99.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ambessa+signature+196&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ambessa+signature+196&_sacat=183454&LH_BIN=1",
+          "median": 183.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/vnd/ambessa-matriarch-of-war-signature-196",
+          "tcg_market": 409.0,
+          "tcg_low": 183.0,
+          "fair": 183.0,
+          "psa10": 400.0,
+          "psa10_n": 23,
+          "last_sale": {
+            "day": "2026-11-21",
+            "grade": "PSA 10",
+            "price": 255.0
+          }
         },
         {
           "key": "sig-ven-197",
@@ -310,10 +589,23 @@
           "title": "Heart of the Tempest",
           "n": 5,
           "fresh": 2,
-          "median": 701.7,
+          "ask_median": 701.7,
           "low": 569.55,
           "cheapest": 322.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Kennen+signature+197&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Kennen+signature+197&_sacat=183454&LH_BIN=1",
+          "median": 417.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/vnd/kennen-heart-of-the-tempest-signature-197",
+          "tcg_market": 1040.0,
+          "tcg_low": 417.0,
+          "fair": 417.0,
+          "psa10": 721.0,
+          "psa10_n": 32,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 721.0
+          }
         }
       ]
     },
@@ -331,10 +623,23 @@
           "title": "Virtuoso",
           "n": 9,
           "fresh": 2,
-          "median": 410.0,
+          "ask_median": 410.0,
           "low": 395.0,
           "cheapest": 395.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Jhin+signature+226&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Jhin+signature+226&_sacat=183454&LH_BIN=1",
+          "median": 395.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/unl/jhin-virtuoso-signature-226",
+          "tcg_market": 628.0,
+          "tcg_low": 395.0,
+          "fair": 395.0,
+          "psa10": 720.0,
+          "psa10_n": 24,
+          "last_sale": {
+            "day": "2026-11-21",
+            "grade": "PSA 9",
+            "price": 248.0
+          }
         },
         {
           "key": "sig-unl-227",
@@ -343,10 +648,23 @@
           "title": "Pridestalker",
           "n": 2,
           "fresh": 1,
-          "median": 429.0,
+          "ask_median": 429.0,
           "low": 429.0,
           "cheapest": 224.98,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Rengar+signature+227&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Rengar+signature+227&_sacat=183454&LH_BIN=1",
+          "median": 280.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/unl/rengar-pridestalker-signature-227",
+          "tcg_market": 593.0,
+          "tcg_low": 280.0,
+          "fair": 280.0,
+          "psa10": 610.0,
+          "psa10_n": 17,
+          "last_sale": {
+            "day": "2026-11-20",
+            "grade": "PSA 10",
+            "price": 480.0
+          }
         },
         {
           "key": "sig-unl-228",
@@ -355,10 +673,23 @@
           "title": "Bloodharbor Ripper",
           "n": 3,
           "fresh": 1,
-          "median": 464.74,
+          "ask_median": 464.74,
           "low": 464.74,
           "cheapest": 234.98,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Pyke+signature+228&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Pyke+signature+228&_sacat=183454&LH_BIN=1",
+          "median": 414.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/unl/pyke-bloodharbor-ripper-signature-228",
+          "tcg_market": 601.0,
+          "tcg_low": 414.0,
+          "fair": 414.0,
+          "psa10": 675.0,
+          "psa10_n": 29,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 590.0
+          }
         },
         {
           "key": "sig-unl-229",
@@ -367,10 +698,23 @@
           "title": "Piltover Enforcer",
           "n": 7,
           "fresh": 1,
-          "median": 699.99,
+          "ask_median": 699.99,
           "low": 227.99,
           "cheapest": 227.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Vi+signature+229&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Vi+signature+229&_sacat=183454&LH_BIN=1",
+          "median": 475.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/unl/vi-piltover-enforcer-signature-229",
+          "tcg_market": 654.0,
+          "tcg_low": 475.0,
+          "fair": 475.0,
+          "psa10": 737.0,
+          "psa10_n": 30,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 718.0
+          }
         },
         {
           "key": "sig-unl-230",
@@ -379,10 +723,23 @@
           "title": "Bashful Bloom",
           "n": 8,
           "fresh": 3,
-          "median": 491.19,
+          "ask_median": 491.19,
           "low": 456.11,
           "cheapest": 182.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Lillia+signature+230&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Lillia+signature+230&_sacat=183454&LH_BIN=1",
+          "median": 380.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/unl/lillia-bashful-bloom-signature-230",
+          "tcg_market": 523.0,
+          "tcg_low": 380.0,
+          "fair": 380.0,
+          "psa10": 555.0,
+          "psa10_n": 30,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 490.0
+          }
         },
         {
           "key": "sig-unl-231",
@@ -391,10 +748,23 @@
           "title": "Wuju Master",
           "n": 3,
           "fresh": 1,
-          "median": 264.99,
+          "ask_median": 264.99,
           "low": 264.99,
           "cheapest": 264.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Master+Yi+signature+231&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Master+Yi+signature+231&_sacat=183454&LH_BIN=1",
+          "median": 213.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/unl/master-yi-wuju-master-signature-231",
+          "tcg_market": 442.0,
+          "tcg_low": 213.0,
+          "fair": 213.0,
+          "psa10": 583.0,
+          "psa10_n": 41,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 510.0
+          }
         },
         {
           "key": "sig-unl-232",
@@ -403,10 +773,23 @@
           "title": "Gloomist",
           "n": 5,
           "fresh": 2,
-          "median": 625.0,
+          "ask_median": 625.0,
           "low": 625.0,
           "cheapest": 98.67,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Vex+signature+232&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Vex+signature+232&_sacat=183454&LH_BIN=1",
+          "median": 595.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/unl/vex-gloomist-signature-232",
+          "tcg_market": 661.0,
+          "tcg_low": 595.0,
+          "fair": 595.0,
+          "psa10": 800.0,
+          "psa10_n": 31,
+          "last_sale": {
+            "day": "2026-11-17",
+            "grade": "TAG 9",
+            "price": 500.0
+          }
         },
         {
           "key": "sig-unl-233",
@@ -415,10 +798,23 @@
           "title": "Green Father",
           "n": 5,
           "fresh": 0,
-          "median": 420.0,
+          "ask_median": 420.0,
           "low": 420.0,
           "cheapest": 420.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ivern+signature+233&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ivern+signature+233&_sacat=183454&LH_BIN=1",
+          "median": 297.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/unl/ivern-green-father-signature-233",
+          "tcg_market": 428.0,
+          "tcg_low": 297.0,
+          "fair": 297.0,
+          "psa10": 431.0,
+          "psa10_n": 17,
+          "last_sale": {
+            "day": "2026-11-21",
+            "grade": "PSA 10",
+            "price": 423.0
+          }
         },
         {
           "key": "sig-unl-234",
@@ -427,10 +823,23 @@
           "title": "Scorn of the Moon",
           "n": 5,
           "fresh": 2,
-          "median": 1200.0,
+          "ask_median": 1200.0,
           "low": 1200.0,
           "cheapest": 587.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Diana+signature+234&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Diana+signature+234&_sacat=183454&LH_BIN=1",
+          "median": 1180.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/unl/diana-scorn-of-the-moon-signature-234",
+          "tcg_market": 1549.0,
+          "tcg_low": 1180.0,
+          "fair": 1180.0,
+          "psa10": 1650.0,
+          "psa10_n": 30,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "BGS 9.5",
+            "price": 1025.0
+          }
         },
         {
           "key": "sig-unl-235",
@@ -439,10 +848,23 @@
           "title": "Deceiver",
           "n": 7,
           "fresh": 2,
-          "median": 849.99,
+          "ask_median": 849.99,
           "low": 782.0,
           "cheapest": 475.82,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+LeBlanc+signature+235&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+LeBlanc+signature+235&_sacat=183454&LH_BIN=1",
+          "median": 664.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/unl/leblanc-deceiver-signature-235",
+          "tcg_market": 989.0,
+          "tcg_low": 664.0,
+          "fair": 664.0,
+          "psa10": 1009.0,
+          "psa10_n": 28,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 821.0
+          }
         },
         {
           "key": "sig-unl-236",
@@ -451,10 +873,23 @@
           "title": "Voidreaver",
           "n": 6,
           "fresh": 1,
-          "median": 501.92,
+          "ask_median": 501.92,
           "low": 188.99,
           "cheapest": 188.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Kha%27Zix+signature+236&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Kha%27Zix+signature+236&_sacat=183454&LH_BIN=1",
+          "median": 400.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/unl/khazix-voidreaver-signature-236",
+          "tcg_market": 454.0,
+          "tcg_low": 400.0,
+          "fair": 400.0,
+          "psa10": 454.0,
+          "psa10_n": 26,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 419.0
+          }
         },
         {
           "key": "sig-unl-237",
@@ -463,10 +898,23 @@
           "title": "Keeper of the Hammer",
           "n": 4,
           "fresh": 0,
-          "median": 229.99,
+          "ask_median": 229.99,
           "low": 229.99,
           "cheapest": 193.87,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Poppy+signature+237&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Poppy+signature+237&_sacat=183454&LH_BIN=1",
+          "median": 284.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/unl/poppy-keeper-of-the-hammer-signature-237",
+          "tcg_market": 426.0,
+          "tcg_low": 284.0,
+          "fair": 284.0,
+          "psa10": 513.0,
+          "psa10_n": 27,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 521.0
+          }
         }
       ]
     },
@@ -484,10 +932,23 @@
           "title": "Hunter",
           "n": 2,
           "fresh": 1,
-          "median": 1050.0,
+          "ask_median": 1050.0,
           "low": 1050.0,
           "cheapest": 1050.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Vayne+signature+223&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Vayne+signature+223&_sacat=183454&LH_BIN=1",
+          "median": 1296.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/sfd/vayne-hunter-signature-223",
+          "tcg_market": 1335.0,
+          "tcg_low": 1296.0,
+          "fair": 1296.0,
+          "psa10": 1850.0,
+          "psa10_n": 38,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 1411.0
+          }
         },
         {
           "key": "sig-sfd-224",
@@ -496,10 +957,23 @@
           "title": "Exalted",
           "n": 3,
           "fresh": 0,
-          "median": 675.0,
+          "ask_median": 675.0,
           "low": 465.0,
           "cheapest": 465.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Aphelios+signature+224&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Aphelios+signature+224&_sacat=183454&LH_BIN=1",
+          "median": 479.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/sfd/aphelios-exalted-signature-224",
+          "tcg_market": 577.0,
+          "tcg_low": 479.0,
+          "fair": 479.0,
+          "psa10": 650.0,
+          "psa10_n": 46,
+          "last_sale": {
+            "day": "2026-11-18",
+            "grade": "PSA 10",
+            "price": 490.0
+          }
         },
         {
           "key": "sig-sfd-225",
@@ -508,10 +982,23 @@
           "title": "Fervent",
           "n": 3,
           "fresh": 0,
-          "median": 1543.74,
+          "ask_median": 1543.74,
           "low": 1543.74,
           "cheapest": 1543.74,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Irelia+signature+225&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Irelia+signature+225&_sacat=183454&LH_BIN=1",
+          "median": 1293.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/sfd/irelia-fervent-signature-225",
+          "tcg_market": 1777.0,
+          "tcg_low": 1293.0,
+          "fair": 1293.0,
+          "psa10": 2400.0,
+          "psa10_n": 39,
+          "last_sale": {
+            "day": "2026-11-15",
+            "grade": "BGS 9.5",
+            "price": 1058.0
+          }
         },
         {
           "key": "sig-sfd-227",
@@ -520,10 +1007,23 @@
           "title": "Inquisitive",
           "n": 2,
           "fresh": 0,
-          "median": 4800.0,
+          "ask_median": 4800.0,
           "low": 4800.0,
           "cheapest": 4800.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ahri+signature+227&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ahri+signature+227&_sacat=183454&LH_BIN=1",
+          "median": 4975.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/sfd/ahri-inquisitive-signature-227",
+          "tcg_market": 5708.0,
+          "tcg_low": 4975.0,
+          "fair": 4975.0,
+          "psa10": 6400.0,
+          "psa10_n": 30,
+          "last_sale": {
+            "day": "2026-11-21",
+            "grade": "PSA 10",
+            "price": 5647.0
+          }
         },
         {
           "key": "sig-sfd-228",
@@ -532,10 +1032,23 @@
           "title": "Mercurial",
           "n": 4,
           "fresh": 0,
-          "median": 499.99,
+          "ask_median": 499.99,
           "low": 499.99,
           "cheapest": 220.83,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Bard+signature+228&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Bard+signature+228&_sacat=183454&LH_BIN=1",
+          "median": 450.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/sfd/bard-mercurial-signature-228",
+          "tcg_market": 486.0,
+          "tcg_low": 450.0,
+          "fair": 450.0,
+          "psa10": 490.0,
+          "psa10_n": 36,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 540.0
+          }
         },
         {
           "key": "sig-sfd-230",
@@ -544,10 +1057,23 @@
           "title": "Strategist",
           "n": 1,
           "fresh": 0,
-          "median": 1355.26,
+          "ask_median": 1355.26,
           "low": 1355.26,
           "cheapest": 1355.26,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Teemo+signature+230&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Teemo+signature+230&_sacat=183454&LH_BIN=1",
+          "median": 794.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/sfd/teemo-strategist-signature-230",
+          "tcg_market": 794.0,
+          "tcg_low": 860.0,
+          "fair": 794.0,
+          "psa10": 1025.0,
+          "psa10_n": 34,
+          "last_sale": {
+            "day": "2026-11-20",
+            "grade": "PSA 10",
+            "price": 1250.0
+          }
         },
         {
           "key": "sig-sfd-232",
@@ -556,10 +1082,23 @@
           "title": "Brawler",
           "n": 5,
           "fresh": 1,
-          "median": 445.0,
+          "ask_median": 445.0,
           "low": 445.0,
           "cheapest": 445.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Sett+signature+232&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Sett+signature+232&_sacat=183454&LH_BIN=1",
+          "median": 444.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/sfd/sett-brawler-signature-232",
+          "tcg_market": 498.0,
+          "tcg_low": 444.0,
+          "fair": 444.0,
+          "psa10": 543.0,
+          "psa10_n": 25,
+          "last_sale": {
+            "day": "2026-11-17",
+            "grade": "PSA 10",
+            "price": 543.0
+          }
         },
         {
           "key": "sig-sfd-233",
@@ -568,10 +1107,23 @@
           "title": "Blademaster",
           "n": 3,
           "fresh": 1,
-          "median": 494.95,
+          "ask_median": 494.95,
           "low": 494.95,
           "cheapest": 494.95,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Yone+signature+233&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Yone+signature+233&_sacat=183454&LH_BIN=1",
+          "median": 500.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/sfd/yone-blademaster-signature-233",
+          "tcg_market": 619.0,
+          "tcg_low": 500.0,
+          "fair": 500.0,
+          "psa10": 675.0,
+          "psa10_n": 39,
+          "last_sale": {
+            "day": "2026-11-20",
+            "grade": "PSA 10",
+            "price": 536.0
+          }
         },
         {
           "key": "sig-sfd-235",
@@ -580,10 +1132,23 @@
           "title": "Windrider",
           "n": 9,
           "fresh": 0,
-          "median": 710.4,
+          "ask_median": 710.4,
           "low": 599.99,
           "cheapest": 341.36,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Yasuo+signature+235&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Yasuo+signature+235&_sacat=183454&LH_BIN=1",
+          "median": 320.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/sfd/yasuo-windrider-signature-235",
+          "tcg_market": 572.0,
+          "tcg_low": 320.0,
+          "fair": 320.0,
+          "psa10": 560.0,
+          "psa10_n": 36,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 560.0
+          }
         },
         {
           "key": "sig-sfd-236",
@@ -592,10 +1157,23 @@
           "title": "Executioner",
           "n": 2,
           "fresh": 0,
-          "median": 288.24,
+          "ask_median": 288.24,
           "low": 288.24,
           "cheapest": 288.24,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Darius+signature+236&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Darius+signature+236&_sacat=183454&LH_BIN=1",
+          "median": 335.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/sfd/darius-executioner-signature-236",
+          "tcg_market": 403.0,
+          "tcg_low": 335.0,
+          "fair": 335.0,
+          "psa10": 493.0,
+          "psa10_n": 27,
+          "last_sale": {
+            "day": "2026-11-20",
+            "grade": "PSA 10",
+            "price": 493.0
+          }
         },
         {
           "key": "sig-sfd-237",
@@ -604,10 +1182,23 @@
           "title": "Channeler",
           "n": 3,
           "fresh": 0,
-          "median": 555.27,
+          "ask_median": 555.27,
           "low": 384.95,
           "cheapest": 384.95,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Karma+signature+237&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Karma+signature+237&_sacat=183454&LH_BIN=1",
+          "median": 354.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/sfd/karma-channeler-signature-237",
+          "tcg_market": 354.0,
+          "tcg_low": 370.0,
+          "fair": 354.0,
+          "psa10": 499.0,
+          "psa10_n": 29,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 9",
+            "price": 240.0
+          }
         },
         {
           "key": "sig-sfd-239",
@@ -616,10 +1207,23 @@
           "title": "Wanderer",
           "n": 5,
           "fresh": 1,
-          "median": 800.0,
+          "ask_median": 800.0,
           "low": 800.0,
           "cheapest": 759.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Soraka+signature+239&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Soraka+signature+239&_sacat=183454&LH_BIN=1",
+          "median": 575.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/sfd/soraka-wanderer-signature-239",
+          "tcg_market": 905.0,
+          "tcg_low": 575.0,
+          "fair": 575.0,
+          "psa10": 785.0,
+          "psa10_n": 35,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 627.0
+          }
         }
       ]
     },
@@ -637,10 +1241,23 @@
           "title": "Daughter of the Void",
           "n": 0,
           "fresh": 0,
-          "median": null,
+          "ask_median": null,
           "low": null,
           "cheapest": null,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Kai%27Sa+signature+299&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Kai%27Sa+signature+299&_sacat=183454&LH_BIN=1",
+          "median": 2200.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/ogn/kaisa-daughter-of-the-void-signature-299",
+          "tcg_market": 3837.0,
+          "tcg_low": 2200.0,
+          "fair": 2200.0,
+          "psa10": 5400.0,
+          "psa10_n": 29,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 4800.0
+          }
         },
         {
           "key": "sig-ogn-300",
@@ -649,10 +1266,23 @@
           "title": "Relentless Storm",
           "n": 7,
           "fresh": 1,
-          "median": 766.55,
+          "ask_median": 766.55,
           "low": 766.55,
           "cheapest": 750.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Volibear+signature+300&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Volibear+signature+300&_sacat=183454&LH_BIN=1",
+          "median": 600.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/ogn/volibear-relentless-storm-signature-300",
+          "tcg_market": 838.0,
+          "tcg_low": 600.0,
+          "fair": 600.0,
+          "psa10": 952.0,
+          "psa10_n": 24,
+          "last_sale": {
+            "day": "2026-11-20",
+            "grade": "PSA 9",
+            "price": 480.0
+          }
         },
         {
           "key": "sig-ogn-301",
@@ -661,10 +1291,23 @@
           "title": "Loose Cannon",
           "n": 4,
           "fresh": 4,
-          "median": 1350.0,
+          "ask_median": 1350.0,
           "low": 92.99,
           "cheapest": 92.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Jinx+signature+301&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Jinx+signature+301&_sacat=183454&LH_BIN=1",
+          "median": 1779.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/ogn/jinx-loose-cannon-signature-301",
+          "tcg_market": 1779.0,
+          "tcg_low": 1800.0,
+          "fair": 1779.0,
+          "psa10": 2011.0,
+          "psa10_n": 39,
+          "last_sale": {
+            "day": "2026-11-21",
+            "grade": "TAG 9",
+            "price": 906.0
+          }
         },
         {
           "key": "sig-ogn-302",
@@ -673,10 +1316,23 @@
           "title": "Hand of Noxus",
           "n": 5,
           "fresh": 1,
-          "median": 561.36,
+          "ask_median": 561.36,
           "low": 380.0,
           "cheapest": 380.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Darius+signature+302&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Darius+signature+302&_sacat=183454&LH_BIN=1",
+          "median": 400.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/ogn/darius-hand-of-noxus-signature-302",
+          "tcg_market": 547.0,
+          "tcg_low": 400.0,
+          "fair": 400.0,
+          "psa10": 660.0,
+          "psa10_n": 28,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 618.0
+          }
         },
         {
           "key": "sig-ogn-303",
@@ -685,10 +1341,23 @@
           "title": "Nine-Tailed Fox",
           "n": 6,
           "fresh": 0,
-          "median": 4000.0,
+          "ask_median": 4000.0,
           "low": 3999.99,
           "cheapest": 1251.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ahri+signature+303&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Ahri+signature+303&_sacat=183454&LH_BIN=1",
+          "median": 3773.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/ogn/ahri-nine-tailed-fox-signature-303",
+          "tcg_market": 4331.0,
+          "tcg_low": 3773.0,
+          "fair": 3773.0,
+          "psa10": 6700.0,
+          "psa10_n": 25,
+          "last_sale": {
+            "day": "2026-11-21",
+            "grade": "PSA 9",
+            "price": 2353.0
+          }
         },
         {
           "key": "sig-ogn-304",
@@ -697,10 +1366,23 @@
           "title": "Blind Monk",
           "n": 2,
           "fresh": 1,
-          "median": 1100.0,
+          "ask_median": 1100.0,
           "low": 1100.0,
           "cheapest": 1100.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Lee+Sin+signature+304&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Lee+Sin+signature+304&_sacat=183454&LH_BIN=1",
+          "median": 1190.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/ogn/lee-sin-blind-monk-signature-304",
+          "tcg_market": 1360.0,
+          "tcg_low": 1190.0,
+          "fair": 1190.0,
+          "psa10": 1800.0,
+          "psa10_n": 32,
+          "last_sale": {
+            "day": "2026-11-20",
+            "grade": "PSA 10",
+            "price": 1523.0
+          }
         },
         {
           "key": "sig-ogn-305",
@@ -709,10 +1391,23 @@
           "title": "Unforgiven",
           "n": 3,
           "fresh": 1,
-          "median": 850.0,
+          "ask_median": 850.0,
           "low": 850.0,
           "cheapest": 850.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Yasuo+signature+305&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Yasuo+signature+305&_sacat=183454&LH_BIN=1",
+          "median": 738.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/ogn/yasuo-unforgiven-signature-305",
+          "tcg_market": 903.0,
+          "tcg_low": 738.0,
+          "fair": 738.0,
+          "psa10": 1400.0,
+          "psa10_n": 28,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 1125.0
+          }
         },
         {
           "key": "sig-ogn-306",
@@ -721,10 +1416,23 @@
           "title": "Radiant Dawn",
           "n": 3,
           "fresh": 1,
-          "median": 784.95,
+          "ask_median": 784.95,
           "low": 784.95,
           "cheapest": 757.09,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Leona+signature+306&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Leona+signature+306&_sacat=183454&LH_BIN=1",
+          "median": 780.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/ogn/leona-radiant-dawn-signature-306",
+          "tcg_market": 922.0,
+          "tcg_low": 780.0,
+          "fair": 780.0,
+          "psa10": 900.0,
+          "psa10_n": 23,
+          "last_sale": {
+            "day": "2026-11-18",
+            "grade": "PSA 10",
+            "price": 825.0
+          }
         },
         {
           "key": "sig-ogn-307",
@@ -733,10 +1441,23 @@
           "title": "Swift Scout",
           "n": 2,
           "fresh": 0,
-          "median": 2245.99,
+          "ask_median": 2245.99,
           "low": 1500.0,
           "cheapest": 1500.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Teemo+signature+307&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Teemo+signature+307&_sacat=183454&LH_BIN=1",
+          "median": 1138.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/ogn/teemo-swift-scout-signature-307",
+          "tcg_market": 1139.0,
+          "tcg_low": 1138.0,
+          "fair": 1138.0,
+          "psa10": 1650.0,
+          "psa10_n": 40,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 9",
+            "price": 710.0
+          }
         },
         {
           "key": "sig-ogn-308",
@@ -745,10 +1466,23 @@
           "title": "Herald of the Arcane",
           "n": 1,
           "fresh": 0,
-          "median": 1500.0,
+          "ask_median": 1500.0,
           "low": 1500.0,
           "cheapest": 1500.0,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Viktor+signature+308&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Viktor+signature+308&_sacat=183454&LH_BIN=1",
+          "median": 625.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/ogn/viktor-herald-of-the-arcane-signature-308",
+          "tcg_market": 688.0,
+          "tcg_low": 625.0,
+          "fair": 625.0,
+          "psa10": 815.0,
+          "psa10_n": 23,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 815.0
+          }
         },
         {
           "key": "sig-ogn-309",
@@ -757,10 +1491,23 @@
           "title": "Bounty Hunter",
           "n": 6,
           "fresh": 0,
-          "median": 1335.0,
+          "ask_median": 1335.0,
           "low": 689.99,
           "cheapest": 480.19,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Miss+Fortune+signature+309&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Miss+Fortune+signature+309&_sacat=183454&LH_BIN=1",
+          "median": 1100.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/ogn/miss-fortune-bounty-hunter-signature-309",
+          "tcg_market": 1569.0,
+          "tcg_low": 1100.0,
+          "fair": 1100.0,
+          "psa10": 1800.0,
+          "psa10_n": 36,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 1678.0
+          }
         },
         {
           "key": "sig-ogn-310",
@@ -769,13 +1516,30 @@
           "title": "The Boss",
           "n": 3,
           "fresh": 1,
-          "median": 599.99,
+          "ask_median": 599.99,
           "low": 599.99,
           "cheapest": 599.99,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Sett+signature+310&_sacat=183454&LH_BIN=1"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=riftbound+Sett+signature+310&_sacat=183454&LH_BIN=1",
+          "median": 675.0,
+          "price_source": "tcghq",
+          "hq_url": "https://www.yourtcghq.com/cards/ogn/sett-the-boss-signature-310",
+          "tcg_market": 700.0,
+          "tcg_low": 675.0,
+          "fair": 675.0,
+          "psa10": 1001.0,
+          "psa10_n": 21,
+          "last_sale": {
+            "day": "2026-11-22",
+            "grade": "PSA 10",
+            "price": 1001.0
+          }
         }
       ]
     }
   ],
-  "method": "Recency-weighted median (weight halves every 14 days of listing age) of current eBay Buy It Now asking prices (incl. shipping) for raw, English copies identified by card number (or full Legend name + set). Graded, Chinese, damaged, alt-art and low-feedback listings removed. Asking prices, not sold prices."
+  "method": "Fair value (raw, English) = the lower of the TCGplayer market price and the cheapest current TCGplayer listing, via TCG HQ. If TCG HQ has no data: recency-weighted median (weight halves every 14 days) of current eBay Buy It Now asks, identified by card number. PSA 10 = recency-weighted median of TCG HQ's verified eBay PSA 10 sales in the last 90 days.",
+  "sources": {
+    "sold": "TCG HQ (yourtcghq.com)",
+    "asks": "eBay Browse API"
+  }
 }
