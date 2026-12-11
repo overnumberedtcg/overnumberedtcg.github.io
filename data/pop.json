@@ -1131,7 +1131,7 @@
     {
       "name": "Teemo GG EZ",
       "sub": "promo",
-      "kind": "other",
+      "kind": "chase",
       "hq_url": "https://www.yourtcghq.com/cards/pro/teemo-scout-gg-ez-197b-298",
       "psa10": 1363,
       "psa_total": 1897,
@@ -1156,7 +1156,7 @@
     {
       "name": "Ahri Metal",
       "sub": "Prize Wall",
-      "kind": "other",
+      "kind": "chase",
       "hq_url": "https://www.yourtcghq.com/cards/pro/ahri-nine-tailed-fox-metal-prize-wall-255-298-pw",
       "psa10": 162,
       "psa_total": 185,
@@ -1181,7 +1181,7 @@
     {
       "name": "Baron Nashor Ultimate",
       "sub": "Unleashed",
-      "kind": "other",
+      "kind": "chase",
       "hq_url": "https://www.yourtcghq.com/cards/unl/baron-nashor-238",
       "psa10": 609,
       "psa_total": 677,
@@ -1206,7 +1206,7 @@
     {
       "name": "Kai'Sa Metal",
       "sub": "Prize Wall",
-      "kind": "other",
+      "kind": "chase",
       "hq_url": "https://www.yourtcghq.com/cards/pro/kaisa-daughter-of-the-void-metal-prize-wall-247-298-pw",
       "psa10": 121,
       "psa_total": 146,
@@ -1231,7 +1231,7 @@
     {
       "name": "Ahri Overnumbered",
       "sub": "Spiritforged #227",
-      "kind": "other",
+      "kind": "overnumbered",
       "hq_url": "https://www.yourtcghq.com/cards/sfd/ahri-inquisitive-227",
       "psa10": 1044,
       "psa_total": 1148,
@@ -1256,7 +1256,7 @@
     {
       "name": "Teemo Metal",
       "sub": "Prize Wall",
-      "kind": "other",
+      "kind": "chase",
       "hq_url": "https://www.yourtcghq.com/cards/pro/teemo-swift-scout-metal-prize-wall-263-298-pw",
       "psa10": 81,
       "psa_total": 102,
@@ -1281,7 +1281,7 @@
     {
       "name": "Teemo Alt Art",
       "sub": "promo",
-      "kind": "other",
+      "kind": "chase",
       "hq_url": "https://www.yourtcghq.com/cards/pro/teemo-swift-scout-alternate-art-263a-298",
       "psa10": 814,
       "psa_total": 1183,
@@ -1306,7 +1306,7 @@
     {
       "name": "Jinx Metal",
       "sub": "Prize Wall",
-      "kind": "other",
+      "kind": "chase",
       "hq_url": "https://www.yourtcghq.com/cards/pro/jinx-loose-cannon-metal-prize-wall-251-298-pw",
       "psa10": 102,
       "psa_total": 131,
@@ -1331,7 +1331,7 @@
     {
       "name": "Irelia Metal",
       "sub": "Prize Wall",
-      "kind": "other",
+      "kind": "chase",
       "hq_url": "https://www.yourtcghq.com/cards/pro/irelia-blade-dancer-metal-prize-wall-195-221-pw",
       "psa10": 102,
       "psa_total": 110,
@@ -1356,7 +1356,7 @@
     {
       "name": "Ahri Overnumbered",
       "sub": "Origins #303",
-      "kind": "other",
+      "kind": "overnumbered",
       "hq_url": "https://www.yourtcghq.com/cards/ogn/ahri-nine-tailed-fox-303",
       "psa10": 1006,
       "psa_total": 1149,
@@ -1381,7 +1381,7 @@
     {
       "name": "Miss Fortune Metal",
       "sub": "Prize Wall",
-      "kind": "other",
+      "kind": "chase",
       "hq_url": "https://www.yourtcghq.com/cards/pro/miss-fortune-bounty-hunter-metal-prize-wall-267-298-pw",
       "psa10": 79,
       "psa_total": 96,
@@ -1406,7 +1406,7 @@
     {
       "name": "Kai'Sa Overnumbered",
       "sub": "Origins #299",
-      "kind": "other",
+      "kind": "overnumbered",
       "hq_url": "https://www.yourtcghq.com/cards/ogn/kaisa-daughter-of-the-void-299",
       "psa10": 820,
       "psa_total": 957,
